@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ताज़ा खबरें - Triloki News</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: white;
+      padding: 1.5rem;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.5rem;
+    }
+
+    nav {
+      background: #111;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 1.2rem;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00d4ff;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1.5rem;
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 2rem;
+    }
+
+    .main-news {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    }
+
+    .headline {
+      font-size: 2.2rem;
+      color: #c0392b;
+      margin-bottom: 1rem;
+      border-bottom: 3px solid #eee;
+      padding-bottom: 0.8rem;
+    }
+
+    .article {
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #eee;
+    }
+
+    .article h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.6rem;
+      color: #2c3e50;
+    }
+
+    .article .meta {
+      font-size: 0.9rem;
+      color: #777;
+      margin-bottom: 0.8rem;
+    }
+
+    .sidebar {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 10px;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    }
+
+    .sidebar h3 {
+      color: #e74c3c;
+      margin-bottom: 1rem;
+      border-bottom: 2px solid #eee;
+      padding-bottom: 0.5rem;
+    }
+
+    .sidebar ul {
+      list-style: none;
+    }
+
+    .sidebar ul li {
+      margin: 1rem 0;
+      padding: 0.8rem;
+      background: #f9f9f9;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+
+    .sidebar ul li:hover {
+      background: #e8f4ff;
+      transform: translateX(5px);
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      text-align: center;
+      padding: 1.5rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        grid-template-columns: 1fr;
+      }
+      
+      header h1 {
+        font-size: 2.2rem;
+      }
+      
+      .headline {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>ताज़ा खबरें</h1>
+    <p>Triloki News – सच सबसे आगे</p>
+  </header>
+
+  <nav>
+    <a href="#">होम</a>
+    <a href="#">देश</a>
+    <a href="#">विदेश</a>
+    <a href="#">खेल</a>
+    <a href="#">मनोरंजन</a>
+    <a href="#">बिजनेस</a>
+  </nav>
+
+  <div class="container">
+
+    <main class="main-news">
+      <h2 class="headline">आज की बड़ी खबरें</h2>
+
+      <div class="article">
+        <h2>नई शिक्षा नीति 2026: बड़ा बदलाव, अब 5वीं तक मातृभाषा में पढ़ाई</h2>
+        <div class="meta">18 जनवरी 2026 | शिक्षा मंत्रालय</div>
+        <p>केंद्र सरकार ने नई शिक्षा नीति में बड़ा ऐलान किया है। अब कक्षा 5 तक की पढ़ाई पूरी तरह मातृभाषा या क्षेत्रीय भाषा में होगी...</p>
+      </div>
+
+      <div class="article">
+        <h2>भारत ने लॉन्च किया सबसे तेज 6G टेस्ट नेटवर्क</h2>
+        <div class="meta">1
